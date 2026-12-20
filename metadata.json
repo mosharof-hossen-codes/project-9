@@ -1,0 +1,6 @@
+{
+  "name": "FixMate",
+  "description": "Smart Device & Home Appliance Repair Service Platform — book verified local technicians, track repair status in real time, and pay securely after completion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
